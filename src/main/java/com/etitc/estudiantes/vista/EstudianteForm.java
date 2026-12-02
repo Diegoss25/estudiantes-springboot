@@ -7,7 +7,6 @@ import javax.swing.*;
 
 public class EstudianteForm {
     private JPanel panelPrincipal;
-    private JTextField txtId;
     private JTextField txtNombre;
     private JTextField txtApellido;
     private JTextField txtTelefono;
@@ -46,9 +45,6 @@ public class EstudianteForm {
         }
 
         Estudiante estudiante = new Estudiante();
-        if (!txtId.getText().trim().isEmpty()) {
-            estudiante.setIdEstudiante(Integer.parseInt(txtId.getText().trim()));
-        }
         estudiante.setNombre(nombre);
         estudiante.setApellido(apellido);
         estudiante.setTelefono(telefono);
@@ -64,7 +60,6 @@ public class EstudianteForm {
     }
 
     private void limpiarCampos() {
-        txtId.setText("");
         txtNombre.setText("");
         txtApellido.setText("");
         txtTelefono.setText("");
